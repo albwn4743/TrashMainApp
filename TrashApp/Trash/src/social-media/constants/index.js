@@ -1,0 +1,2 @@
+export const supabaseUrl = 'https://xjechutieuwurfwgrudb.supabase.co';
+export const supabaseAnonKey='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhqZWNodXRpZXV3dXJmd2dydWRiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Mzc2OTAyMTksImV4cCI6MjA1MzI2NjIxOX0.a-9PQl9Dcsf6ZGgcCLR-9CftQY2ZS3od_JpUZLTGrUs';
